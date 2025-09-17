@@ -1,0 +1,7 @@
+{
+  "name": "AI Personal Assistant",
+  "description": "An AI-powered personal assistant for your desktop, capable of handling tasks like calculations, taking notes, and searching the web through a conversational interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
